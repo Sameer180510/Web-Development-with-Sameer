@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacking Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background: black;
+            color: #00ff00;
+            font-family: monospace;
+            padding: 20px;
+        }
+
+        #terminal {
+            white-space: pre-line;
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        /* Blinking dots effect */
+        .dots::after {
+            content: '';
+            animation: blink 1s infinite steps(4);
+        }
+
+        @keyframes blink {
+            0% {
+                content: '';
+            }
+
+            25% {
+                content: '.';
+            }
+
+            50% {
+                content: '..';
+            }
+
+            75% {
+                content: '...';
+            }
+
+            100% {
+                content: '';
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="terminal"></div>
+    <!-- <script src="script.js"></script> -->
+    <script>
+        const messages = [
+            "Initializing hacking",
+            "Reading your files",
+            "Password files detected",
+            "Sending all passwords and personal files to server",
+            "Cleaning up",
+            "Teri fielding to set hai beta",
+            "Ab to tu gya"
+        ];
+        function showMessage(message) {
+            const terminal = document.getElementById("terminal");
+            // Create message line
+            let line = document.createElement("div");
+            line.textContent = message;
+            // Add blinking dots
+            let dots = document.createElement("span");
+            dots.classList.add("dots");
+            line.appendChild(dots);
+            terminal.appendChild(line);
+        }
+        async function hackingSimulator() {
+            for (let msg of messages) {
+                // Random delay between 1 - 7 seconds
+                let delay = Math.floor(Math.random() * 7000) + 1000;
+                await new Promise(resolve => setTimeout(resolve, delay));
+                showMessage(msg);
+            }
+        }
+        
+        // Start simulator
+        hackingSimulator();
+
+    </script>
+</body>
+
+</html>

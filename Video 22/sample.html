@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive Page</title>
+  <style>
+    :root {
+      font-size: 16px; /* Base font size for rem and em */
+    }
+
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    .container {
+      width: 80vw;
+      min-height: 80vh;
+      margin: 2rem auto;
+      display: flex;
+      gap: 2rem;
+      background-color: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 1rem;
+    }
+
+    .sidebar {
+      width: 15vmin;
+      background-color: #333;
+      color: white;
+      padding: 1rem;
+      font-size: 1rem;
+    }
+
+    .content {
+      flex: 1;
+      font-size: 1.2rem; /* Rem-based text sizing */
+    }
+
+    .nested {
+      font-size: 1.5em; /* Relative to .content */
+      margin-top: 1rem;
+    }
+
+    .nested .child {
+      font-size: 1.2em; /* Relative to .nested */
+      width: 80%;
+      background-color: #ddd;
+      padding: 0.5em;
+      margin-top: 0.5em;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <aside class="sidebar">
+      Sidebar<br>
+      (width: 15vmin)
+    </aside>
+
+    <main class="content">
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse bibendum, orci ac tincidunt suscipit, nulla erat cursus lorem, at scelerisque libero velit vel enim.
+      </p>
+
+      <div class="nested">
+        Nested Element (1.5em)
+        <div class="child">
+          Child Element (1.2em of 1.5em) <br>
+          Width: 80% of parent
+        </div>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>

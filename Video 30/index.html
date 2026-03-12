@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables</title>
+    <style>
+        :root{
+            --color:rgb(98, 96, 177);
+            --seccolor:rgba(64, 5, 240, 0.895);
+            --defpad: 30px;
+            --defop: 0.2
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        ul{
+            display: flex;
+        }
+        ul li{
+            list-style: none;
+            /* opacity: 0.3; */
+            opacity: var(--defop);
+            /* padding: 35px; */
+            padding: var(--defpad);
+            border: 7px solid var(--seccolor);
+        }
+        ul li:first-child{
+            --color:rgb(17, 189, 237);
+            background-color: var(--color,red);
+            /* var(--color,red) If there is no --color variable in the entire code then it will automatically choose the red color */
+        }
+        .nav{
+            /* background-color: rgb(249, 195, 18); */
+            background-color: var(--color);
+        }
+        .container{
+            /* background-color: rgb(204, 178, 91); */
+            background-color: var(--seccolor);
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum laudantium impedit dolorem ex iusto! Quas aspernatur dignissimos quia. Velit ratione, quod cumque eos laboriosam corrupti voluptate ex est? Natus nam laudantium officia veritatis praesentium ratione, accusantium sapiente corrupti ad repudiandae dicta porro modi nobis a.
+    </div>
+</body>
+</html>

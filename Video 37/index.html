@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 5</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        main {
+            background-color: black;
+            color: white;
+            padding: 35px;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+        }
+        
+        header>nav {
+            height: 90px;
+            background-color: pink;
+            font-size: 1.5rem;
+            padding-top: 20px;
+            text-align: center;
+        }
+
+        .container {
+            background-color: green;
+            margin: 20px 30px;
+            text-align: center;
+            padding: 60px 25px;
+        }
+
+        .left-box {
+            border: 2px solid wheat;
+            padding: 0px 15px;
+            width: 40%;
+            height: 70vh;
+            margin: 14px;
+            background-color: palevioletred;
+            display: inline-block;
+        }
+        
+        .right-box {
+            border: 2px solid wheat;
+            padding: 0px 15px;
+            width: 40%;
+            height: 70vh;
+            margin: 14px;
+            background-color: blue;
+            display: inline-block;
+        }
+
+        .welcome {
+            padding: 35px;
+            margin: 15px auto;
+            width: 70%;
+            border-radius: 30px;
+            color: white;
+            text-align: center;
+            font-size: 4.2rem;
+            border: 2px solid gray;
+        }
+
+        div > img {
+
+            width: 60px;
+            height: 60px;
+            background-color: #555;
+            border-radius: 50%;
+            position: fixed;
+            bottom: 20px;
+            right: 70px;
+        }
+
+        footer {
+            background-color: bisque;
+            height: 100px;
+            text-align: center;
+            font-size: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>Navigation Bar</nav>
+    </header>
+    <main>
+        <section class="container">
+            <div class="left-box">Left Content</div>
+            <div class="right-box">Right Content</div>
+        </section>
+        <div class="welcome">
+            Welcome to this Sigma Web Development Express
+        </div>
+        <div>
+            <img src="https://uxwing.com/wp-content/themes/uxwing/download/peoples-avatars/man-user-circle-icon.png"
+                alt="Logo" >
+        </div>
+    </main>
+    <footer>
+        &copy; Sam D2
+    </footer>
+</body>
+
+</html>

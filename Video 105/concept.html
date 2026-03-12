@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why React?</title>
+    <style>
+        .box {
+            color: red;
+            background-color: yellow;
+            border: 2px solid black;
+            height: 100px;
+            width: 100px;
+            padding: 3px;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <script>
+        // but what if? aisa kuch ho jata
+        let box1 = "I am box 1";
+        let box2 = "I am box 2";
+        let box3 = "I am box 3";
+    </script>
+    <!-- <div class="box box1">box1</div> -->
+
+    <div class="box box1">I am box 1</div>
+    <div class="box box2">I am box 2</div>
+    <div class="box box3">I am box 3</div>
+
+
+
+    <script>
+        setTimeout(() => {
+            document.querySelector(".box1").innerHTML = "Hey"
+        }, 1000);
+
+        setTimeout(() => {
+            document.querySelector(".box2").innerHTML = "hi"
+        }, 2000);
+
+        setTimeout(() => {
+            document.querySelector(".box3").innerHTML = "Hello"
+        }, 3000);       
+    </script>
+</body>
+
+</html>

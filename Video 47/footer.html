@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UltraEdit Footer</title>
+  <style>
+    /* Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .heading {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .heading h2 {
+      font-size: 28px;
+      color: #222;
+    }
+
+    .version {
+      display: block;
+      margin-top: 8px;
+      color: #777;
+      font-size: 14px;
+    }
+
+    /* Grid for downloads */
+    .downloads {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .lang-block {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .lang-block h3 {
+      font-size: 20px;
+      color: #333;
+      margin-bottom: 5px;
+    }
+
+    .language {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .download a {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #0073e6;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .download a:hover {
+      background-color: #005bb5;
+    }
+
+    .sha {
+      margin-top: 15px;
+      font-weight: bold;
+      color: #444;
+    }
+
+    .sha-number {
+      font-family: monospace;
+      font-size: 12px;
+      word-break: break-all;
+      color: #888;
+    }
+
+    @media (max-width: 600px) {
+      .heading h2 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="heading">
+      <h2>Download UltraEdit</h2>
+      <span class="version">v2025.0 (released 2025-07-07) | Hotfix information</span>
+    </div>
+
+    <div class="downloads">
+
+      <!-- English -->
+      <div class="lang-block">
+        <h3>English</h3>
+        <div class="language">English</div>
+        <div class="download">
+          <a href="ue_english_64.exe" download>Download 64-bit</a>
+        </div>
+        <div class="sha">SHA256</div>
+        <div class="sha-number">2B5F29FFD0BC7921E7682F52B9E1B7F1F1B9CBED56B6FED4193B1A50C6F8BB67</div>
+      </div>
+
+      <!-- German -->
+      <div class="lang-block">
+        <h3>Deutsch</h3>
+        <div class="language">German</div>
+        <div class="download">
+          <a href="ue_german_64.exe" download>Download 64-bit</a>
+        </div>
+        <div class="sha">SHA256</div>
+        <div class="sha-number">527C50553AB3EB825AFF2177913D288BA58EFFED6F04162D12E3B49483F9269F</div>
+      </div>
+
+      <!-- Italian -->
+      <div class="lang-block">
+        <h3>Italiano</h3>
+        <div class="language">Italian</div>
+        <div class="download">
+          <a href="ue_italian_64.exe" download>Download 64-bit</a>
+        </div>
+        <div class="sha">SHA256</div>
+        <div class="sha-number">88D3584DDE520165887E591A1137A678A67960EF5039863836A752E82D252FE0</div>
+      </div>
+
+      <!-- Spanish -->
+      <div class="lang-block">
+        <h3>Español</h3>
+        <div class="language">Spanish</div>
+        <div class="download">
+          <a href="ue_spanish_64.exe" download>Download 64-bit</a>
+        </div>
+        <div class="sha">SHA256</div>
+        <div class="sha-number">2B5F29FFD0BC7921E7682F52B9E1B7F1F1B9CBED56B6FED4193B1A50C6F8BB67</div>
+      </div>
+
+      <!-- French -->
+      <div class="lang-block">
+        <h3>Français</h3>
+        <div class="language">French</div>
+        <div class="download">
+          <a href="ue_french_64.exe" download>Download 64-bit</a>
+        </div>
+        <div class="sha">SHA256</div>
+        <div class="sha-number">507AF399F87D0D0910E522CE43BC8496059981EE17FA24AB8CA851681C1DF8B1</div>
+      </div>
+
+      <!-- Brazilian Portuguese -->
+      <div class="lang-block">
+        <h3>Português brasileiro</h3>
+        <div class="language">Brazilian Portuguese</div>
+        <div class="download">
+          <a href="ue_portuguese_64.exe" download>Download 64-bit</a>
+        </div>
+        <div class="sha">SHA256</div>
+        <div class="sha-number">D72AC7F008622DE15123BC8DEC64A1C14493D7EE2DA62D38F940073B96EB5B35</div>
+      </div>
+
+      <!-- Japanese -->
+      <div class="lang-block">
+        <h3>日本語</h3>
+        <div class="language">Japanese</div>
+        <div class="download">
+          <a href="ue_japanese_64.exe" download>Download 64-bit</a>
+        </div>
+        <div class="sha">SHA256</div>
+        <div class="sha-number">4AE478AED14822EAE9E3515F91CDBE1AF7637D55787CEF971E6017561A4F814D</div>
+      </div>
+
+      <!-- Korean -->
+      <div class="lang-block">
+        <h3>한국어</h3>
+        <div class="language">Korean</div>
+        <div class="download">
+          <a href="ue_korean_64.exe" download>Download 64-bit</a>
+        </div>
+        <div class="sha">SHA256</div>
+        <div class="sha-number">61AB452BE28930876127544D04F70364B38E85E07D8ADD7323F7BFE6F733D6B3</div>
+      </div>
+
+      <!-- Chinese -->
+      <div class="lang-block">
+        <h3>华语</h3>
+        <div class="language">Chinese</div>
+        <div class="download">
+          <a href="ue_chinese_64.exe" download>Download 64-bit</a>
+        </div>
+        <div class="sha">SHA256</div>
+        <div class="sha-number">205744EC73695C578663DEBF736A8CA087D48DF68792A8D772A1D4362C9084C3</div>
+      </div>
+
+      <!-- Traditional Chinese -->
+      <div class="lang-block">
+        <h3>華語</h3>
+        <div class="language">Traditional Chinese</div>
+        <div class="download">
+          <a href="ue_chinese_traditional_64.exe" download>Download 64-bit</a>
+        </div>
+        <div class="sha">SHA256</div>
+        <div class="sha-number">4EB4CE9FFE28248BC2152336396C60146CB87B9C094F9E334836AC7812A957B4</div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>

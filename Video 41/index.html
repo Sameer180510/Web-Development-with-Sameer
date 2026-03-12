@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 6</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        div {
+            display: flex;
+            height: 45px;
+            background-color: white;
+            justify-content: center;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            box-shadow: 16px 13px 20px 7px rgba(0, 0, 0, 0.1);
+            background-color: white;
+        }
+
+        .logo {
+            height: 40px;
+        }
+
+        .navbar-center .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        div li:hover {
+            color: #009bb3;
+        }
+
+        .nav-links li {
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        .navbar-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .language-btn {
+            background: none;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .language-btn:hover {
+            color: #009bb3;
+            background-color: whitesmoke;
+        }
+
+        .download-btn {
+            background-color: #00b6d1;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .download-btn:hover {
+            color: black;
+            background-color: #009bb3;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar-left">
+            <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/Background-2.png" alt="UltraEdit Logo"
+                class="logo">
+        </div>
+        <div class="navbar-center">
+            <ul class="nav-links">
+                <li><a href="#"></a>Products ▼</li>
+                <li><a href="#"></a>Pricing ▼</li>
+                <li><a href="#"></a>Resources ▼</li>
+                <li><a href="#"></a>About Us ▼</li>
+            </ul>
+        </div>
+        <div class="navbar-right">
+            <button class="language-btn">🌐 EN ▼</button>
+            <button class="download-btn">Download</button>
+        </div>
+    </nav>
+</body>
+
+</html>

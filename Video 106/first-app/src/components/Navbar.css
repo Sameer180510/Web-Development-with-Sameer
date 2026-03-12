@@ -1,0 +1,16 @@
+nav ul {
+    display: flex;
+}
+
+li{
+    list-style: none;
+}
+
+ul{
+    gap: 50px;
+}
+
+nav{
+    background-color: bisque;
+    padding: 30px;
+}

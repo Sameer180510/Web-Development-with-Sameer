@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UltraEdit Clone</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a2d9c3f8b1.js" crossorigin="anonymous"></script>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: 'Segoe UI', sans-serif; color:#333; }
+a { text-decoration:none; color:inherit; }
+header { width:100%; }
+
+.navbar {
+  display:flex; justify-content:space-between; align-items:center;
+  padding: 0.75rem 2rem; background:#fff; box-shadow:0 2px 4px rgba(0,0,0,0.1);
+}
+.logo { height: 45px; }
+
+.center { display:flex; gap:2rem; list-style:none; }
+.center li a {
+  font-weight:500; padding:0.5rem; position:relative;
+  transition: color 0.2s;
+}
+.center li a:hover {
+  color:#00b6d1;
+}
+.center li a i { margin-left:0.3rem; }
+
+.right { display:flex; align-items:center; gap:1rem; }
+.icon-btn {
+  background:none; border:1px solid #ccc; border-radius:4px;
+  padding:0.4rem 0.8rem; font-size:0.9rem; cursor:pointer;
+  display:flex; align-items:center; gap:0.3rem;
+}
+.icon-btn:hover { border-color:#00b6d1; color:#00b6d1; }
+
+.download-btn {
+  background:#00b6d1; color:#fff; border:none; padding:0.6rem 1.2rem;
+  border-radius:20px; font-weight:600; cursor:pointer;
+  transition: background 0.3s;
+}
+.download-btn:hover { background:#009bb3; }
+
+.hero {
+  display:flex; justify-content:center; align-items:center;
+  background:#f5f8fa; height:300px;
+}
+.hero-content { text-align:center; }
+.hero-content h1 {
+  margin-bottom:1rem; font-size:2rem; color:#222;
+}
+.hero-content p { margin-bottom:1.5rem; font-size:1.1rem; }
+.hero-download {
+  background:#00b6d1; color:#fff; border:none; padding:0.8rem 2rem;
+  font-size:1.1rem; border-radius:30px; cursor:pointer;
+  transition: background 0.3s;
+}
+.hero-download:hover { background:#009bb3; }
+
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="left">
+        <img src="https://www.ultraedit.com/wp-content/uploads/2022/10/UE-Logo.png" alt="UltraEdit Logo" class="logo">
+      </div>
+      <ul class="center">
+        <li><a href="#">Products <i class="fas fa-caret-down"></i></a></li>
+        <li><a href="#">Pricing <i class="fas fa-caret-down"></i></a></li>
+        <li><a href="#">Resources <i class="fas fa-caret-down"></i></a></li>
+        <li><a href="#">About Us</a></li>
+      </ul>
+      <div class="right">
+        <button class="icon-btn"><i class="fas fa-globe"></i> EN <i class="fas fa-caret-down"></i></button>
+        <button class="download-btn">Download</button>
+      </div>
+    </nav>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>UltraEdit: The World's #1 Text Editor</h1>
+        <p>Available for Windows, Mac & Linux. Try for free today.</p>
+        <button class="hero-download">Download Now</button>
+      </div>
+    </section>
+  </header>
+</body>
+</html>

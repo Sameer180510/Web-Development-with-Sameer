@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 6</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            background-color: white;
+        }
+
+        .logo {
+            height: 40px;
+        }
+
+ 
+        .navbar-center .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        div li:hover {
+            color: #009bb3;
+        }
+
+        .nav-links li {
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        .navbar-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .language-btn {
+            background: none;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .language-btn:hover {
+            color: #009bb3;
+            background-color: whitesmoke;
+        }
+
+        .download-btn {
+            background-color: #00b6d1;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .download-btn:hover {
+            color: black;
+            background-color: #009bb3;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 80px auto 40px;
+            /* add top margin to clear navbar */
+            padding: 0 20px;
+        }
+
+        .heading h2 {
+            font-size: 1.75rem;
+            margin-bottom: 8px;
+        }
+
+        .heading .version {
+            font-size: 0.9rem;
+            font-weight: 300;
+            color: #555;
+        }
+
+        .downloads {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .lang-block {
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            background-color: #f9f9f9;
+            box-shadow: 2px 2px 5px rgba(150, 142, 142, 0.5);
+            padding: 20px;
+        }
+
+        .lang-name {
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        .language {
+            margin-bottom: 12px;
+            text-align: center;
+            font-size: small;
+            padding: 0;
+        }
+
+        .download {
+            text-align: center;
+        }
+
+        .download a {
+            display: inline-block;
+            padding: 10px 16px;
+            background: #0077cc;
+            color: white;
+            border-radius: 4px;
+            text-decoration: none;
+
+        }
+
+        .download a:hover {
+            background-color: #005fa3;
+        }
+
+        .sha {
+            font-size: 0.9rem;
+            text-align: center;
+            margin-top: 8px;
+        }
+
+        .sha-number {
+            font-family: monospace;
+            font-size: 0.85rem;
+            text-align: center;
+            word-break: break-word;
+            margin-top: 4px;
+        }
+
+        @media (min-width: 900px) {
+            .downloads {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar-left">
+            <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/Background-2.png" alt="UltraEdit Logo"
+                class="logo">
+        </div>
+        <div class="navbar-center">
+            <ul class="nav-links">
+                <li><a href="#"></a>Products ▼</li>
+                <li><a href="#"></a>Pricing ▼</li>
+                <li><a href="#"></a>Resources ▼</li>
+                <li><a href="#"></a>About Us ▼</li>
+            </ul>
+        </div>
+        <div class="navbar-right">
+            <button class="language-btn">🌐 EN ▼</button>
+            <button class="download-btn">Download</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="heading">
+            <h2>
+                <span class="h2">
+                    Download UltraEdit
+                </span>
+                <span class="version">v2025.0 (released 2025-07-07) | Hotfix information</span>
+            </h2>
+        </div>
+
+        <div class="downloads">
+            <!-- English -->
+            <div class="lang-block">
+                <div class="lang-name">English</div>
+                <div class="language"></div>
+                <div class="download">
+                    <a href="ue_english_64.exe" target="_blank">Download 64-bit</a>
+                </div>
+                <div class="sha">SHA256</div>
+                <div class="sha-number">2B5F29FFD0BC7921E7682F52B9E1B7F1F1B9CBED56B6FED4193B1A50C6F8BB67</div>
+            </div>
+
+            <!-- German -->
+            <div class="lang-block">
+                <div class="lang-name">Deutsch</div>
+                <div class="language">German</div>
+                <div class="download">
+                    <a href="ue_german_64.exe">Download 64-bit</a>
+                </div>
+                <div class="sha">SHA256</div>
+                <div class="sha-number">527C50553AB3EB825AFF2177913D288BA58EFFED6F04162D12E3B49483F9269F</div>
+            </div>
+
+            <!-- Italian -->
+            <div class="lang-block">
+                <div class="lang-name">Italiano</div>
+                <div class="language">Italian</div>
+                <div class="download">
+                    <a href="ue_italian_64.exe">Download 64-bit</a>
+                </div>
+                <div class="sha">SHA256</div>
+                <div class="sha-number">88D3584DDE520165887E591A1137A678A67960EF5039863836A752E82D252FE0</div>
+            </div>
+
+            <!-- Spanish -->
+            <div class="lang-block">
+                <div class="lang-name">Español</div>
+                <div class="language">Spanish</div>
+                <div class="download">
+                    <a href="ue_spanish_64.exe">Download 64-bit</a>
+                </div>
+                <div class="sha">SHA256</div>
+                <div class="sha-number">2B5F29FFD0BC7921E7682F52B9E1B7F1F1B9CBED56B6FED4193B1A50C6F8BB67</div>
+            </div>
+
+            <!-- French -->
+            <div class="lang-block">
+                <div class="lang-name">français</div>
+                <div class="language">French</div>
+                <div class="download">
+                    <a href="ue_french_64.exe">Download 64-bit</a>
+                </div>
+                <div class="sha">SHA256</div>
+                <div class="sha-number">507AF399F87D0D0910E522CE43BC8496059981EE17FA24AB8CA851681C1DF8B1</div>
+            </div>
+
+            <!-- Brazilian Portuguese -->
+            <div class="lang-block">
+                <div class="lang-name">Português brasileiro</div>
+                <div class="language">Brazilian Portuguese</div>
+                <div class="download">
+                    <a href="ue_portuguese_64.exe">Download 64-bit</a>
+                </div>
+                <div class="sha">SHA256</div>
+                <div class="sha-number">D72AC7F008622DE15123BC8DEC64A1C14493D7EE2DA62D38F940073B96EB5B35</div>
+            </div>
+
+            <!-- Japanese -->
+            <div class="lang-block">
+                <div class="lang-name">日本</div>
+                <div class="language">Japanese</div>
+                <div class="download">
+                    <a href="ue_japanese_64.exe">Download 64-bit</a>
+                </div>
+                <div class="sha">SHA256</div>
+                <div class="sha-number">4AE478AED14822EAE9E3515F91CDBE1AF7637D55787CEF971E6017561A4F814D</div>
+            </div>
+
+            <!-- Korean -->
+            <div class="lang-block">
+                <div class="lang-name">한국어</div>
+                <div class="language">Korean</div>
+                <div class="download">
+                    <a href="ue_korean_64.exe">Download 64-bit</a>
+                </div>
+                <div class="sha">SHA256</div>
+                <div class="sha-number">61AB452BE28930876127544D04F70364B38E85E07D8ADD7323F7BFE6F733D6B3</div>
+            </div>
+
+            <!-- Chinese -->
+            <div class="lang-block">
+                <div class="lang-name">华语</div>
+                <div class="language">Chinese</div>
+                <div class="download">
+                    <a href="ue_chinese_64.exe">Download 64-bit</a>
+                </div>
+                <div class="sha">SHA256</div>
+                <div class="sha-number">205744EC73695C578663DEBF736A8CA087D48DF68792A8D772A1D4362C9084C3</div>
+            </div>
+
+            <!-- Traditional Chinese -->
+            <div class="lang-block">
+                <div class="lang-name">華語</div>
+                <div class="language">Traditional Chinese</div>
+                <div class="download">
+                    <a href="ue_chinese_traditional_64.exe">Download 64-bit</a>
+                </div>
+                <div class="sha">SHA256</div>
+                <div class="sha-number">4EB4CE9FFE28248BC2152336396C60146CB87B9C094F9E334836AC7812A957B4</div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

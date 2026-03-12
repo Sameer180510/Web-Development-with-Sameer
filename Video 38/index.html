@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox</title>
+    <style>
+        .container {
+            border: 2px solid red;
+            display: flex;
+            height: 80vh;
+            /* justify-content: center; */
+            /* align-items: center; */
+            /* flex-direction: column; */
+            /* flex-direction: column-reverse; */
+            /* flex-wrap: wrap; */
+            align-content: flex-start;
+            /* There is no justify-content in flexbox */
+            /* We use align-items when we have only 1 line and we use  align-content: when we have multiple lines */
+            /* gap: 30px; */
+            /* row-gap: 40px;
+            column-gap: 30px; */
+            gap: 40px 10px;
+        }
+
+        .item {
+            /* flex-grow: 1; */
+            height: 82px;
+            width: 82px;
+            background-color: blueviolet;
+            border: 2px solid black;
+            /* margin: 4px; */
+        }
+
+        .order-1 {
+            order: 1;
+        }
+
+        .order-2 {
+            order: 2;
+        }
+
+        .order-3 {
+            order: 3;
+        }
+
+        .item3{
+            /* flex-grow: 2; */
+            /* flex-shrink: 2; */
+            align-self: flex-end;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <div class="item order-3">1 and it has order 3</div>
+            <div class="item">2</div>
+            <div class="item  item3">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+            <div class="item"></div>
+            <div class="item order-2">It is order 2 div</div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item order-1">It is order 1 div</div>
+            <div class="item"></div>
+        </div>
+    </main>
+</body>
+
+</html>

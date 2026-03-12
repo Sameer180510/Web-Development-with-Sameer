@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        
+        /* Element Selector */
+        div{
+            background-color: green;
+        }
+         /* Class Selector */
+        .red{
+            background-color: red;
+        }
+        /* ID Selector */
+        #blue{
+            background-color: blue;
+        }
+        /* Child Selector */
+        div > p{
+            color: red;
+            background-color: yellow;
+        }
+        /* Descedent Selector */
+        div p{
+            color: red;
+            background-color: yellow;
+        }
+         /* Universal Selector */
+         * {
+            margin: 0;
+            padding: 0;
+         }
+          /* Pseudo Selector */
+          a:visited{
+            color: green;
+          }
+          a:link{
+            color: red;
+          }
+          a:active{
+            background-color: yellow;
+          }
+          a:hover{
+            background-color: pink;
+          }
+          p:first-child{
+            background-color: violet;
+          }
+    </style>
+</head>
+<body>
+    <main class="one">
+        <p>I am first</p>
+        <p>I am second</p>
+    </main>
+    <div class="red">
+        I am a div 1
+        <article>
+            <p>I am a 1st para inside div</p>
+            <p>I am a 2nd para inside div</p>
+        </article>
+    </div>
+    <div>
+        I am div 2
+    </div>
+    <div id="blue">
+        I am div 3
+    </div>
+    <a href="https://www.google.com">Go to Google</a>
+    <a href="https://www.facebook.com">Go to Facebook</a>
+    <a href="https://www.youtube.com/playlist?list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w">Go to sample</a>
+</body>
+</html>

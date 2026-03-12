@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button>Add Note</button>
+
+    <div class="note"></div>
+
+    <script>
+
+        // let a = prompt("Enter your name: ")
+        // // console.log(a)
+
+
+        // // Don't use document.write() because:
+        // // It can overwrite your whole page and blocks page loading. It's outdated and bad for performance.
+        // document.write("Welcome " + a) // Violation] Avoid using document.write().
+
+
+        // Now, Storing value in browser
+        function saveNoteTOLocalStorage(note) {
+            localStorage.setItem("note", note)
+
+        }
+
+        let note = localStorage.getItem("note")
+        if (note) {
+            {
+                document.querySelector(".note").innerHTML = note
+            }
+        }
+
+        document.querySelector("button").addEventListener("click", () => {
+            let note = prompt("Enter your note: ")
+            saveNoteTOLocalStorage(note)
+            document.querySelector(".note").innerHTML = note
+        })
+    </script>
+</body>
+
+</html>

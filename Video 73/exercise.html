@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video 73 Exercise</title>
+    <style>
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .card {
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            overflow: hidden;
+            font-family: Poppins, Roboto, Arial, sans-serif;
+        }
+
+        .thumbnail {
+            position: relative;
+            cursor: pointer;
+        }
+
+        .thumbnail img {
+            width: 100%;
+            display: block;
+        }
+
+        .duration {
+            position: absolute;
+            bottom: 5px;
+            right: 5px;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            font-size: 12px;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+
+        .info {
+            padding: 10px;
+        }
+
+        .title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .meta {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .card:hover {
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transform: translateY(-2px);
+            transition: all 0.2s ease;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container" id="container"></div>
+
+    <script>
+        // Utility: Format views (e.g., 560000 -> 560k, 7200000 -> 7.2M)
+        function formatViews(views) {
+            if (views >= 1000000) {
+                return (views / 1000000).toFixed(1) + "M";
+            } else if (views >= 1000) {
+                return (views / 1000).toFixed(0) + "K";
+            }
+            return views;
+        }
+
+        // Function to create a video card
+        function createCard(title, channel, views, monthsOld, duration, thumbnail) {
+            let container = document.getElementById("container");
+
+            // Create card
+            let card = document.createElement("div");
+            card.classList.add("card");
+
+            // Thumbnail section
+            let thumbDiv = document.createElement("div");
+            thumbDiv.classList.add("thumbnail");
+
+            let img = document.createElement("img");
+            img.src = thumbnail;
+
+            let durationDiv = document.createElement("div");
+            durationDiv.classList.add("duration");
+            durationDiv.innerText = duration;
+
+            thumbDiv.appendChild(img);
+            thumbDiv.appendChild(durationDiv);
+
+            // Info section
+            let infoDiv = document.createElement("div");
+            infoDiv.classList.add("info");
+
+            let titleDiv = document.createElement("div");
+            titleDiv.classList.add("title");
+            titleDiv.innerText = title;
+
+            let metaDiv = document.createElement("div");
+            metaDiv.classList.add("meta");
+            metaDiv.innerText = `${channel} • ${formatViews(views)} views • ${monthsOld} month${monthsOld !== 1 ? 's' : ''} ago`;
+
+
+            infoDiv.appendChild(titleDiv);
+            infoDiv.appendChild(metaDiv);
+
+            // Assemble card
+            card.appendChild(thumbDiv);
+            card.appendChild(infoDiv);
+
+            // Add to container
+            container.appendChild(card);
+        }
+
+        // Example usage
+        createCard(
+            "Installing VS Code  & How Websites Works | Sigma Web Development Course  - Tutorial #1",
+            "CodeWithHarry",
+            5800000,
+            2,
+            "31:20",
+            "https://i.ytimg.com/vi/tVzUXW6siu0/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDf-xrqgUw55JSfKsoykKVhngkzRA"
+        );
+        createCard(
+            "Your First HTML Website | Sigma Web Development Course - Tutorial #2",
+            "CodeWithHarry",
+            727000,
+            1,
+            "28:31",
+            "https://i.ytimg.com/vi/kJEsTjH5mVg/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBN31a8sOnPAnEuvlpME-PMXo_01w"
+        );
+    </script>
+</body>
+
+</html>

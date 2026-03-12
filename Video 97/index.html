@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate Dummy Employee Data</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px;
+        }
+
+        h1 {
+            color: #2c3e50;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #3498db;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        #status {
+            margin-top: 20px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Generate Dummy Employee Data</h1>
+    <button id="generateBtn">Generate Data</button>
+    <p id="status"></p>
+    <script>
+        const button = document.getElementById('generateBtn');
+        const status = document.getElementById('status');
+
+        button.addEventListener('click', async () => {
+            status.textContent = 'Generating data...';
+            try {
+                const response = await fetch('http://localhost:3000/generate-data');
+                const result = await response.json();
+
+                if (response.ok) {
+                    status.textContent = `✅ ${result.data.length} employee records generated successfully.`;
+                } else {
+                    status.textContent = `❌ Error: ${result.error}`;
+                }
+            } catch (err) {
+                status.textContent = '❌ Error connecting to server.';
+                console.error(err);
+            }
+        });
+
+    </script>
+</body>
+
+</html>

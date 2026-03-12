@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Cards</title>
+    <style>
+        /* Add this inside a <style> tag or external CSS file */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            width: 300px;
+            font-family: Arial, sans-serif;
+        }
+
+        .thumbnail-container {
+            position: relative;
+            width: 100%;
+        }
+
+        .thumbnail {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+        }
+
+        .duration {
+            position: absolute;
+            bottom: 8px;
+            right: 8px;
+            background: rgba(0, 0, 0, 0.75);
+            color: white;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        .video-info {
+            margin-top: 10px;
+        }
+
+        .title {
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .channel {
+            color: #606060;
+            font-size: 14px;
+            margin-bottom: 3px;
+        }
+
+        .stats {
+            color: #909090;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container"></div>
+
+    <script>
+        // Your JS will go here
+        function formatViews(views) {
+            if (views >= 1_000_000) {
+                return (views / 1_000_000).toFixed(1).replace(/\.0$/, '') + 'M views';
+            } else if (views >= 1_000) {
+                return (views / 1_000).toFixed(1).replace(/\.0$/, '') + 'k views';
+            }
+            return views + ' views';
+        }
+
+        function createCard(title, channel, views, age, duration, thumbnailUrl) {
+            const container = document.querySelector('.container');
+
+            // Create card
+            const card = document.createElement('div');
+            card.className = 'card';
+
+            // Create thumbnail container
+            const thumbnailContainer = document.createElement('div');
+            thumbnailContainer.className = 'thumbnail-container';
+
+            const thumbnail = document.createElement('img');
+            thumbnail.src = thumbnailUrl;
+            thumbnail.alt = title;
+            thumbnail.className = 'thumbnail';
+
+            const durationElem = document.createElement('span');
+            durationElem.className = 'duration';
+            durationElem.textContent = duration;
+
+            thumbnailContainer.appendChild(thumbnail);
+            thumbnailContainer.appendChild(durationElem);
+
+            // Create video info
+            const videoInfo = document.createElement('div');
+            videoInfo.className = 'video-info';
+
+            const titleElem = document.createElement('div');
+            titleElem.className = 'title';
+            titleElem.textContent = title;
+
+            const channelElem = document.createElement('div');
+            channelElem.className = 'channel';
+            channelElem.textContent = channel;
+
+            const statsElem = document.createElement('div');
+            statsElem.className = 'stats';
+            statsElem.textContent = `${formatViews(views)} • ${age} month${age > 1 ? 's' : ''} ago`;
+
+            videoInfo.appendChild(titleElem);
+            videoInfo.appendChild(channelElem);
+            videoInfo.appendChild(statsElem);
+
+            // Assemble card
+            card.appendChild(thumbnailContainer);
+            card.appendChild(videoInfo);
+
+            // Insert into container
+            container.appendChild(card);
+        }
+
+        createCard(
+            "Learn JavaScript in 20 Minutes",
+            "CodeAcademy",
+            1500000,
+            3,
+            "20:45",
+            "https://i.ytimg.com/vi/hdI2bqOjy3c/hqdefault.jpg"
+        );
+
+        createCard(
+            "CSS Flexbox Tutorial",
+            "DesignCourse",
+            870000,
+            5,
+            "12:30",
+            "https://i.ytimg.com/vi/JJSoEo8JSnc/hqdefault.jpg"
+        );
+
+    </script>
+</body>
+
+</html>

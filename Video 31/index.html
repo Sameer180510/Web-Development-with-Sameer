@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Media Query</title>
+    <style>
+        body {
+            background-color: red;
+        }
+
+        /* @media not|only mediatype and (expressions) {
+            CSS-Code;
+        } */
+
+        /* @media only screen and (min-width:455px) {
+            body{
+                background-color: blue;
+            }
+        } */
+        @media screen and (orientation: landscape) {
+            body{
+                border: 10px solid rgb(28, 8, 249);
+            }
+        }
+
+        @media only screen and (max-width:455px) {
+            body {
+                background-color: blue;
+                border: 10px solid red;
+            }
+
+            .boxes {
+                flex-direction: column;
+            }
+        }
+
+        .boxes {
+            display: flex;
+        }
+
+        .box {
+            width: 125px;
+            height: 125px;
+            padding: 3px;
+            margin: 3px;
+            background-color: yellow
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        Hey I am red body guy!
+    </div>
+
+    <div class="boxes">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+</body>
+
+</html>

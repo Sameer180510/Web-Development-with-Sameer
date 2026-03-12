@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* The specificity of this selector is 1 */
+        h1 {
+            color: gold;
+        }
+
+        /* The specificity of this selector is 1+1o */
+        h1.yellow {
+            color: yellow;
+        }
+
+        /* The specificity of this selector is 10 */
+        .red {
+            color: red;
+        }
+
+        /* The specificity of this selector is 10 */
+        .cpurple {
+            color: purple;
+        }
+
+        /* This is an example of attribute selector. The specificity of this selector is 10 */
+        [data-x="a"] {
+            background-color: blue;
+        }
+
+        /* The specificity of this selector is 1+10+10+10+10=41 */
+        a.harryclass.rohan-class[href]:hover {
+            color: green;
+        }
+
+        div {
+            color: blue;
+            background-color: aqua;
+        }
+
+        p {
+            color: red;
+            background-color: yellow;
+        }
+        .my{
+            color: blue;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="yellow red cpurple" data-x="a">CSS Specificity</h1>
+
+    <h1 class="my">Below is my work</h1>
+
+    <h2>Specificity Calculation</h2>
+
+    <div>
+        <ol>
+            <li>Universal Selector: 0</li>
+            <li>Element selectors and pseudo-elements: 1</li>
+            <li>Class Selectors, attribute selectors and pseudo-classes: 10</li>
+            <li>ID selectors: 100</li>
+            <li>Inline styles: 1000</li>
+        </ol>
+    </div>
+    <p>Inline style + Important = 10000 points</p>
+    <p>Important written as----&gt; !important</p>
+</body>
+
+</html>

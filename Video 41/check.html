@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UltraEdit Navbar Clone</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  height: 40px;
+}
+
+.navbar-center .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.language-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.download-btn {
+  background-color: #00b6d1;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.download-btn:hover {
+  background-color: #009bb3;
+}
+
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-left">
+      <img src="https://www.ultraedit.com/wp-content/uploads/2022/10/UE-Logo.png" alt="UltraEdit Logo" class="logo">
+    </div>
+
+    <div class="navbar-center">
+      <ul class="nav-links">
+        <li>Products ▼</li>
+        <li>Pricing ▼</li>
+        <li>Resources ▼</li>
+        <li>About us</li>
+      </ul>
+    </div>
+
+    <div class="navbar-right">
+      <button class="language-btn">🌐 EN ▼</button>
+      <button class="download-btn">Download</button>
+    </div>
+  </nav>
+</body>
+</html>

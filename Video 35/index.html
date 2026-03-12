@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on CSS Selectors</title>
+    <style>
+        /* .box:first-child{
+            background-color: red;
+        } */
+        /* .box::first-line{
+            background-color: blue;
+        } */
+        /* .boxes *{
+            color: blue;
+            border: 2px solid black;
+        }
+        p, a, .box,[data-color="primary"]{
+            margin-top: 45px;
+            padding-top: 45px;
+        } */
+        /* .box:nth-child(odd){
+            background-color: yellow;
+        } */
+        /* .boxes:nth-last-child(3){
+            background-color: yellow;
+        } */
+
+        .boxes::before{
+            content: "Sameer was nice guy";
+            color: blue;
+        }
+        .boxes::after{
+            content: "But Sam D2 is great guy";
+            color: red;
+        }
+
+        ::selection{
+            color: aqua;
+            background-color: black;
+        }
+        .box::first-letter{
+            color: peru;
+            font-size: larger;
+        }
+        input::placeholder{
+            color: aqua;
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div data-color="primary" class="box">Hey I am a box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">Hey I am a box</div>
+        <input type="text" placeholder="Enter your name here">
+    </div>
+</body>
+</html>
